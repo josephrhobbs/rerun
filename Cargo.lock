@@ -16,6 +16,10 @@ name = "datamonster"
 version = "0.1.0"
 
 [[package]]
+name = "kaleidoscope"
+version = "0.1.0"
+
+[[package]]
 name = "rerun"
 version = "0.1.0"
 dependencies = [

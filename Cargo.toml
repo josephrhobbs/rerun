@@ -1,7 +1,8 @@
 [workspace]
 resolver = "3"
-members = ["lib/datamonster"
-
+members = [
+    "lib/datamonster",
+    "lib/kaleidoscope",
 ]
 
 [package]
