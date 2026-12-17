@@ -1,0 +1,17 @@
+[workspace]
+resolver = "3"
+members = ["lib/datamonster"
+
+]
+
+[package]
+name = "rerun"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "rerun"
+path = "src/main.rs"
+
+[dependencies]
+colored = "3.1.1"
