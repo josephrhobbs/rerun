@@ -2,3 +2,7 @@
 //! Datamonster
 //!
 //! Main library for Datamonster.
+
+mod parse;
+
+pub use parse::ParseFromString;
